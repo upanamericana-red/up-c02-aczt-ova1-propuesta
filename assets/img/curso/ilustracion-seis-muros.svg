@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img"
+     aria-label="Seis muros de ladrillo en fila separan un globo que representa internet del interior de un edificio. Dentro, la sala de la base de datos tiene abierta de par en par su puerta dorada, y una persona que ya está en el interior camina hacia ella.">
+  <!-- Ilustración de marca · Posgrados Panamericana · c02-aczt-ova1 · 1.4 · Único dorado: la puerta abierta por dentro -->
+  <defs>
+    <linearGradient id="ilu-seis-muros-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E4EEEB"/>
+      <stop offset="55%" stop-color="#ECF1EF"/>
+      <stop offset="100%" stop-color="#F6F8F7"/>
+    </linearGradient>
+    <filter id="ilu-seis-muros-sombra" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#0A4039" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="420" rx="4" fill="url(#ilu-seis-muros-fondo)"/>
+  <!-- Internet -->
+  <circle cx="126" cy="222" r="64" fill="#3F7D74"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="4">
+    <ellipse cx="126" cy="222" rx="27" ry="64"/>
+    <path d="M126 158 V286 M62 222 H190 M71 190 H181 M71 254 H181"/>
+  </g>
+  <!-- La red interna: el interior, techado -->
+  <g filter="url(#ilu-seis-muros-sombra)"><rect x="566" y="100" width="574" height="230" fill="#FFFFFF"/></g>
+  <rect x="1128" y="100" width="12" height="230" fill="#0A4039"/>
+  <!-- Los seis controles -->
+  <rect x="236" y="100" width="48" height="230" fill="#0F5C51"/><path d="M248 100 v23 M272 100 v23 M236 123 h48 M260 123 v23 M236 146 h48 M248 146 v23 M272 146 v23 M236 169 h48 M260 169 v23 M236 192 h48 M248 192 v23 M272 192 v23 M236 215 h48 M260 215 v23 M236 238 h48 M248 238 v23 M272 238 v23 M236 261 h48 M260 261 v23 M236 284 h48 M248 284 v23 M272 284 v23 M236 307 h48 M260 307 v23" stroke="#CFE0DC" stroke-width="2" fill="none"/>
+  <rect x="302" y="100" width="48" height="230" fill="#0F5C51"/><path d="M314 100 v23 M338 100 v23 M302 123 h48 M326 123 v23 M302 146 h48 M314 146 v23 M338 146 v23 M302 169 h48 M326 169 v23 M302 192 h48 M314 192 v23 M338 192 v23 M302 215 h48 M326 215 v23 M302 238 h48 M314 238 v23 M338 238 v23 M302 261 h48 M326 261 v23 M302 284 h48 M314 284 v23 M338 284 v23 M302 307 h48 M326 307 v23" stroke="#CFE0DC" stroke-width="2" fill="none"/>
+  <rect x="368" y="100" width="48" height="230" fill="#0F5C51"/><path d="M380 100 v23 M404 100 v23 M368 123 h48 M392 123 v23 M368 146 h48 M380 146 v23 M404 146 v23 M368 169 h48 M392 169 v23 M368 192 h48 M380 192 v23 M404 192 v23 M368 215 h48 M392 215 v23 M368 238 h48 M380 238 v23 M404 238 v23 M368 261 h48 M392 261 v23 M368 284 h48 M380 284 v23 M404 284 v23 M368 307 h48 M392 307 v23" stroke="#CFE0DC" stroke-width="2" fill="none"/>
+  <rect x="434" y="100" width="48" height="230" fill="#0F5C51"/><path d="M446 100 v23 M470 100 v23 M434 123 h48 M458 123 v23 M434 146 h48 M446 146 v23 M470 146 v23 M434 169 h48 M458 169 v23 M434 192 h48 M446 192 v23 M470 192 v23 M434 215 h48 M458 215 v23 M434 238 h48 M446 238 v23 M470 238 v23 M434 261 h48 M458 261 v23 M434 284 h48 M446 284 v23 M470 284 v23 M434 307 h48 M458 307 v23" stroke="#CFE0DC" stroke-width="2" fill="none"/>
+  <rect x="500" y="100" width="48" height="230" fill="#0F5C51"/><path d="M512 100 v23 M536 100 v23 M500 123 h48 M524 123 v23 M500 146 h48 M512 146 v23 M536 146 v23 M500 169 h48 M524 169 v23 M500 192 h48 M512 192 v23 M536 192 v23 M500 215 h48 M524 215 v23 M500 238 h48 M512 238 v23 M536 238 v23 M500 261 h48 M524 261 v23 M500 284 h48 M512 284 v23 M536 284 v23 M500 307 h48 M524 307 v23" stroke="#CFE0DC" stroke-width="2" fill="none"/>
+  <rect x="566" y="100" width="48" height="230" fill="#0F5C51"/><path d="M578 100 v23 M602 100 v23 M566 123 h48 M590 123 v23 M566 146 h48 M578 146 v23 M602 146 v23 M566 169 h48 M590 169 v23 M566 192 h48 M578 192 v23 M602 192 v23 M566 215 h48 M590 215 v23 M566 238 h48 M578 238 v23 M602 238 v23 M566 261 h48 M590 261 v23 M566 284 h48 M578 284 v23 M602 284 v23 M566 307 h48 M590 307 v23" stroke="#CFE0DC" stroke-width="2" fill="none"/>
+  <rect x="554" y="84" width="598" height="16" rx="2" fill="#0A4039"/>
+  <!-- El suelo -->
+  <rect x="60" y="330" width="1092" height="4" fill="#0A4039"/>
+  <!-- La sala de la base de datos -->
+  <rect x="694" y="142" width="220" height="188" fill="#0F5C51"/>
+  <rect x="684" y="132" width="240" height="12" rx="2" fill="#0A4039"/>
+  <rect x="720" y="166" width="126" height="164" fill="#CFE0DC"/>
+  <path d="M743 218 V302 A40 12 0 0 0 823 302 V218 z" fill="#3F7D74"/>
+  <path d="M743 246 A40 12 0 0 0 823 246 V274 A40 12 0 0 1 743 274 z" fill="#0A4039"/>
+  <ellipse cx="783" cy="218" rx="40" ry="12" fill="#FFFFFF"/>
+  <!-- ÚNICO DORADO: la puerta abierta por dentro -->
+  <polygon points="846,166 902,152 902,350 846,330" fill="#B9975B"/>
+  <rect x="886" y="244" width="6" height="22" rx="2" fill="#0A4039"/>
+  <!-- Quien ya está dentro -->
+  <g fill="#0A4039" transform="translate(1036 330)">
+    <circle cx="-6" cy="-174" r="21"/>
+    <polygon points="-24,-146 18,-146 21,-76 -20,-76"/>
+    <polygon points="-20,-80 6,-80 -4,-42 -28,0 -48,0 -26,-46"/>
+    <polygon points="-6,-80 21,-80 28,-42 50,0 30,0 8,-40"/>
+    <polygon points="-24,-146 -10,-124 -62,-94 -68,-106"/>
+  </g>
+</svg>
