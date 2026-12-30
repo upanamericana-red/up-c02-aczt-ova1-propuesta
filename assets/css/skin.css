@@ -2651,3 +2651,27 @@ html[data-sidebar-collapsed="true"][lang] .ova-sidebar .ova-sidebar__menu-item.i
 html[data-sidebar-collapsed="true"][lang] .ova-sidebar .ova-sidebar__menu-item.is-done[data-nivel="1"]::after { content: '\2713'; display: block; position: absolute; inset: 7px auto auto calc(50% + 14px); width: auto; height: auto; background: none; color: var(--mi-num); font: 700 .72rem/1 var(--font-body); }
 html[data-sidebar-collapsed="true"][lang] .ova-sidebar .ova-sidebar__menu-item[data-nivel="1"].is-active { height: 64px; background: var(--mi-franja); }
 html[data-sidebar-collapsed="true"][lang] .ova-sidebar .ova-sidebar__menu-item[data-nivel="1"].is-active .num:not(.num--icono) { font-size: 1.9rem; color: var(--mi-act); }
+
+
+.up-num{font-family:var(--font-body)!important;font-weight:500!important;letter-spacing:-.02em!important}
+.ova-bloque__tag,.ova-callout__tag,.ova-vs .ova-vs__card-tag{font-family:var(--font-body)!important}
+
+html[lang] .ova-sidebar__menu{padding:4px 14px 24px}
+html[lang] .ova-sidebar .ova-sidebar__menu-item{align-items:center;padding:12px 10px;margin:2px 0;border-radius:var(--r-md);grid-template-columns:34px 1fr}
+html[lang] .ova-sidebar .ova-sidebar__menu-item .num{width:34px;font-family:var(--font-body);font-weight:600;font-size:1.3rem}
+html[lang] .ova-sidebar .ova-sidebar__menu-item .num--icono iconify-icon{display:inline-block;font-size:1.45rem;color:var(--mi-num)}
+html[lang] .ova-sidebar .ova-sidebar__menu-item.is-done .num--icono::before{content:none}
+html[lang] .ova-sidebar .ova-sidebar__menu-item.is-done[data-nivel="1"]::after{content:'\2713';display:block;position:absolute;inset:calc(50% - 17px) auto auto 35px;width:auto;height:auto;background:none;color:var(--mi-num);font:700 .72rem/1 var(--font-body)}
+html[lang] .ova-sidebar .ova-sidebar__menu-item[data-nivel="1"].is-active .title{font-family:var(--font-body);font-weight:500;font-size:1rem;line-height:inherit}
+html[lang] .ova-sidebar .ova-sidebar__menu-item[data-nivel="1"].is-active .num{font-size:1.3rem;color:var(--mi-act)}
+html[lang] .ova-sidebar .ova-sidebar__menu-item.is-active .num--icono iconify-icon{color:var(--mi-act)}
+html[lang] .ova-sidebar .ova-sidebar__menu-item[data-nivel="2"]{padding:8px 10px 8px 56px}
+html[lang] .ova-sidebar .ova-sidebar__menu-item:hover{background:color-mix(in srgb,currentColor 6%,transparent)}
+html[lang] .ova-sidebar .ova-sidebar__menu-item:hover .title{text-decoration:none}
+html[lang] .ova-sidebar .ova-sidebar__menu-item.is-active{background:var(--mi-franja)}
+html[lang]:not([data-version="clara"]) .ova-sidebar__course-tag{padding-left:0;border:0;background:none}
+
+html[data-sidebar-collapsed="true"][lang] .ova-sidebar__menu{padding:8px 0 20px}
+html[data-sidebar-collapsed="true"][lang] .ova-sidebar .ova-sidebar__menu-item[data-nivel="1"]{grid-template-columns:1fr;padding:0;margin:0;border-radius:0}
+html[data-sidebar-collapsed="true"][lang] .ova-sidebar .ova-sidebar__menu-item[data-nivel="1"] .num,html[data-sidebar-collapsed="true"][lang] .ova-sidebar .ova-sidebar__menu-item[data-nivel="1"].is-active .num:not(.num--icono){width:auto;font-size:1.25rem}
+html[data-sidebar-collapsed="true"][lang] .ova-sidebar .ova-sidebar__menu-item.is-done[data-nivel="1"]::after{inset:7px auto auto calc(50% + 14px)}
